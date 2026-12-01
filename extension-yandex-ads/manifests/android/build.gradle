@@ -18,7 +18,6 @@ android {
 
 dependencies {
     implementation 'com.yandex.android:mobileads:8.3.0'
-    implementation 'com.yandex.ads.mediation:mobileads-google:25.2.0.2'
     implementation 'com.yandex.ads.mediation:mobileads-unityads:4.17.0.3'
     implementation 'com.yandex.ads.mediation:mobileads-applovin:13.6.3.0'
     implementation 'com.yandex.ads.mediation:mobileads-ironsource:9.2.0.3'

@@ -3,9 +3,6 @@
     <uses-sdk android:minSdkVersion="{{android.minimum_sdk_version}}" android:targetSdkVersion="{{android.target_sdk_version}}" />
       <application>
 
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="{{yandex.app_id_android}}"/>
         <meta-data android:name="applovin.sdk.key"
             android:value="{{yandex.applovin_android}}"/>
 

@@ -1,3 +1,7 @@
+> **Fork (seliseev):** Android build without the Google (AdMob) mediation adapter — no `mobileads-google` and no
+> `com.google.android.gms.ads.APPLICATION_ID`, so `[yandex] app_id_android` is not needed. Used where AdMob is not
+> wanted (RuStore build of World Garden). iOS is unchanged. Upstream: https://github.com/osov/defold-yandex-easy-monetization
+
 # Yandex Mobile Ads SDK for Defold
 _“This plugin is not endorsed or sponsored by Yandex LLC. This is an independent, unofficial plugin. “_
 
