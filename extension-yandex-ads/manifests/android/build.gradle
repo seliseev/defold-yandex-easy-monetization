@@ -27,4 +27,5 @@ dependencies {
     implementation 'com.yandex.ads.mediation:mobileads-bigoads:6.2.0.1'
     implementation 'com.yandex.ads.mediation:mobileads-vungle:7.7.9.1'
     implementation 'com.yandex.ads.mediation:mobileads-mytarget:5.51.2.4'
+    implementation 'com.yandex.ads.mediation:mobileads-inmobi:11.4.1.3'
 }
