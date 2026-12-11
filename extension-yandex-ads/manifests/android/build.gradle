@@ -5,9 +5,11 @@ android {
     }
 }
 
- repositories {
- 	google()
- 	mavenCentral()
+repositories {
+    google()
+    mavenCentral()
+    // Yandex Mobile Ads SDK 8.7.0+ is no longer published to Maven Central
+    maven { url "https://ads.maven.yandex.net/" }
     maven { url "https://android-sdk.is.com/" }
     maven { url "https://artifact.bytedance.com/repository/pangle" }
     maven { url "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea"}
@@ -17,12 +19,12 @@ android {
 }
 
 dependencies {
-    implementation 'com.yandex.android:mobileads:8.3.0'
-    implementation 'com.yandex.ads.mediation:mobileads-unityads:4.17.0.3'
-    implementation 'com.yandex.ads.mediation:mobileads-applovin:13.6.3.0'
-    implementation 'com.yandex.ads.mediation:mobileads-ironsource:9.2.0.3'
-    implementation 'com.yandex.ads.mediation:mobileads-mintegral:17.0.41.3'
-    implementation 'com.yandex.ads.mediation:mobileads-bigoads:5.7.0.3'
-    implementation 'com.yandex.ads.mediation:mobileads-vungle:7.7.0.3'
-    implementation 'com.yandex.ads.mediation:mobileads-mytarget:5.45.3.4'
+    implementation 'com.yandex.android:mobileads:8.8.0'
+    implementation 'com.yandex.ads.mediation:mobileads-unityads:4.20.0.3'
+    implementation 'com.yandex.ads.mediation:mobileads-applovin:13.6.4.1'
+    implementation 'com.yandex.ads.mediation:mobileads-ironsource:9.7.0.1'
+    implementation 'com.yandex.ads.mediation:mobileads-mintegral:17.1.81.3'
+    implementation 'com.yandex.ads.mediation:mobileads-bigoads:6.2.0.1'
+    implementation 'com.yandex.ads.mediation:mobileads-vungle:7.7.9.1'
+    implementation 'com.yandex.ads.mediation:mobileads-mytarget:5.51.2.4'
 }
